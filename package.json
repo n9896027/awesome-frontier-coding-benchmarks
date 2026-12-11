@@ -1,0 +1,25 @@
+{
+  "name": "awesome-frontier-coding-benchmarks",
+  "version": "1.0.0",
+  "description": "2026 frontier AI coding model billing economics, dual-gateway 429/capacity circuit breaker, and 7B-671B GPU VRAM ROI benchmarks.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node tests/run-all.mjs",
+    "calc:spend": "node scripts/calc-gateway-spend.mjs",
+    "calc:vram": "node scripts/vram-and-gpu-roi.mjs"
+  },
+  "keywords": [
+    "llm-benchmarks",
+    "coding-models",
+    "api-gateway",
+    "circuit-breaker",
+    "vram-calculator",
+    "gpu-roi",
+    "ai-engineering",
+    "token-economics"
+  ]
+}

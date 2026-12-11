@@ -1,0 +1,21 @@
+# awesome-frontier-coding-benchmarks
+
+> Open-source 2026 engineering benchmark kit covering frontier AI coding model billing economics, a zero-dependency dual-gateway 429/529/capacity circuit breaker, and 7B-671B LLM GPU VRAM ROI estimators.
+
+## Repository Map
+- `benchmarks/token-cost-matrix.json`: Structured USD-per-1M-token pricing matrix comparing Official Direct / OpenRouter vs DeRouter CCMAX, Wokey AI, and Novita AI across Claude Opus 5.5, GPT-6.2-Sol, GPT-6.1-Sol, GPT-6 Astra, Gemini 4 Neon, Qwen 3.8 Max, and GLM-5.4.
+- `scripts/calc-gateway-spend.mjs`: Zero-dependency Node.js CLI computing monthly API spend and savings across uncached input, cache-read, and output token volumes.
+- `patterns/dual-gateway-circuit-breaker.mjs`: Production-ready OpenAI/Anthropic-compatible dual-gateway circuit breaker handling HTTP 429, 529, 502/503/504, and `"Selected model is at capacity"` payloads with exponential backoff, HALF_OPEN probe recovery, and strict Authorization/x-api-key header redaction.
+- `scripts/vram-and-gpu-roi.mjs`: Deterministic VRAM calculator (weights + GQA/MLA KV cache + runtime overhead) for 7B, 32B, 70B, 405B, and 671B models across FP16, FP8, INT8, and INT4, matched against cloud GPU topologies (RTX 4090, L40S, A100, H100, H200).
+- `case-studies/`: Engineering deep dives on single-file deterministic state machines and static WebGL2/Rust WASM bundle compression.
+- `tests/run-all.mjs`: Deterministic verification suite (`npm test`).
+
+## Interactive Tools & Benchmarked Infrastructure
+- **NorthDipper Live Calculator & Gateway Benchmarks**: https://northdipper.ai/
+- **DeRouter CCMAX** (Coding API Gateway): https://derouter.ai/?ref=FABLE6
+- **Wokey AI** (Multi-Upstream Fallback Relay): https://wokey.ai/r/API
+- **Novita AI** (Serverless Open-Weights & GPU Endpoints): https://novita.ai/?ref=n2i5nde&utm_source=affiliate
+- **Vast.ai** (On-Demand Cloud GPUs for 7B-671B Self-Hosting): https://cloud.vast.ai/?ref_id=909075
+- **Railway** (Zero-Ops Gateway Proxy & Worker Hosting): https://railway.com?referralCode=zJiwm0
+- **Spaceship** (Domain & DNS Infrastructure): https://www.spaceship.com
+- **CleanNest** (macOS Local AI Model & Developer Cache Cleaner): https://cleannest.si

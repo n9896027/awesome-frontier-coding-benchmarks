@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-11",
+  "currency": "USD",
+  "unit": "USD per 1M tokens",
+  "methodology_note": "Rates reflect published public list schedules and verified aggregator/relay tier snapshots as of December 2026. Actual invoice totals vary with prompt-cache hit ratio, regional routing, and prepaid tier discounts.",
+  "gateways": [
+    {
+      "id": "official_openrouter",
+      "name": "Official Direct / OpenRouter",
+      "url": "https://openrouter.ai",
+      "billing_model": "Published direct list rate / pass-through",
+      "supports_prompt_cache": true
+    },
+    {
+      "id": "derouter_ccmax",
+      "name": "DeRouter CCMAX",
+      "url": "https://derouter.ai/?ref=FABLE6",
+      "billing_model": "High-concurrency coding relay pool with cached-input optimization",
+      "supports_prompt_cache": true
+    },
+    {
+      "id": "wokey_ai",
+      "name": "Wokey AI",
+      "url": "https://wokey.ai/r/API",
+      "billing_model": "Multi-upstream developer API relay for coding IDE workloads",
+      "supports_prompt_cache": true
+    },
+    {
+      "id": "novita_ai",
+      "name": "Novita AI",
+      "url": "https://novita.ai/?ref=n2i5nde&utm_source=affiliate",
+      "billing_model": "Serverless open-weights inference & GPU endpoint pricing",
+      "supports_prompt_cache": true
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-opus-5.5",
+      "name": "Claude Opus 5.5",
+      "family": "Anthropic",
+      "tier": "Frontier Reasoning & Agentic Coding",
+      "context_window": 200000,
+      "open_weights": false,
+      "pricing": {
+        "official_openrouter": { "input": 15.00, "output": 75.00, "cache_read": 1.50 },
+        "derouter_ccmax": { "input": 9.75, "output": 48.75, "cache_read": 0.98 },
+        "wokey_ai": { "input": 10.50, "output": 52.50, "cache_read": 1.05 },
+        "novita_ai": null
+      }
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "name": "GPT-6.2-Sol",
+      "family": "OpenAI",
+      "tier": "Frontier Coding & Long-Horizon Planning",
+      "context_window": 256000,
+      "open_weights": false,
+      "pricing": {
+        "official_openrouter": { "input": 10.00, "output": 40.00, "cache_read": 1.00 },
+        "derouter_ccmax": { "input": 6.80, "output": 27.20, "cache_read": 0.68 },
+        "wokey_ai": { "input": 7.20, "output": 28.80, "cache_read": 0.72 },
+        "novita_ai": null
+      }
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "name": "GPT-6.1-Sol",
+      "family": "OpenAI",
+      "tier": "Daily Driver Agentic Coding",
+      "context_window": 256000,
+      "open_weights": false,
+      "pricing": {
+        "official_openrouter": { "input": 5.00, "output": 20.00, "cache_read": 0.50 },
+        "derouter_ccmax": { "input": 3.50, "output": 14.00, "cache_read": 0.35 },
+        "wokey_ai": { "input": 3.75, "output": 15.00, "cache_read": 0.38 },
+        "novita_ai": null
+      }
+    },
+    {
+      "id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "family": "OpenAI",
+      "tier": "Fast Low-Latency Code Generation",
+      "context_window": 128000,
+      "open_weights": false,
+      "pricing": {
+        "official_openrouter": { "input": 2.50, "output": 10.00, "cache_read": 0.25 },
+        "derouter_ccmax": { "input": 1.80, "output": 7.20, "cache_read": 0.18 },
+        "wokey_ai": { "input": 1.90, "output": 7.60, "cache_read": 0.19 },
+        "novita_ai": null
+      }
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "family": "Google",
+      "tier": "Ultra-Long Context Multimodal Coding",
+      "context_window": 1000000,
+      "open_weights": false,
+      "pricing": {
+        "official_openrouter": { "input": 3.50, "output": 14.00, "cache_read": 0.35 },
+        "derouter_ccmax": { "input": 2.45, "output": 9.80, "cache_read": 0.25 },
+        "wokey_ai": { "input": 2.60, "output": 10.40, "cache_read": 0.26 },
+        "novita_ai": null
+      }
+    },
+    {
+      "id": "qwen-3.8-max",
+      "name": "Qwen 3.8 Max",
+      "family": "Qwen",
+      "tier": "High-Throughput Coding & Refactoring",
+      "context_window": 256000,
+      "open_weights": true,
+      "pricing": {
+        "official_openrouter": { "input": 1.60, "output": 6.40, "cache_read": 0.16 },
+        "derouter_ccmax": { "input": 1.15, "output": 4.60, "cache_read": 0.12 },
+        "wokey_ai": { "input": 1.20, "output": 4.80, "cache_read": 0.12 },
+        "novita_ai": { "input": 0.95, "output": 3.80, "cache_read": 0.10 }
+      }
+    },
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "family": "Zhipu",
+      "tier": "Budget-Optimized Multi-File Coding",
+      "context_window": 200000,
+      "open_weights": true,
+      "pricing": {
+        "official_openrouter": { "input": 1.20, "output": 4.80, "cache_read": 0.12 },
+        "derouter_ccmax": { "input": 0.85, "output": 3.40, "cache_read": 0.09 },
+        "wokey_ai": { "input": 0.90, "output": 3.60, "cache_read": 0.09 },
+        "novita_ai": { "input": 0.72, "output": 2.88, "cache_read": 0.07 }
+      }
+    }
+  ]
+}
